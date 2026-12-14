@@ -21,7 +21,5 @@ RSpec.configure do |config|
   config.infer_spec_type_from_file_location!
   config.include FactoryBot::Syntax::Methods
 
-  # rubocop:disable Rails/SaveBang
   Aws.config.update(stub_responses: true)
-  # rubocop:enable Rails/SaveBang
 end
