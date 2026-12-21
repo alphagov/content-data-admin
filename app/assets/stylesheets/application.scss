@@ -1,3 +1,11 @@
+// To utilise publishing_components until @import --> @use migration
+// gem components (must load first so it can configure govuk/base with "with")
+@import "govuk_publishing_components/all-components";
+
+// govuk-frontend settings & helpers for local variables, styles, and partials
+@import "govuk/settings";
+@import "govuk/helpers";
+
 $govuk-tertiary-text-colour: #6a7276;
 $govuk-grey-background-colour: #f3f2f1;
 $sort-link-active-colour: govuk-colour("white");
@@ -6,9 +14,6 @@ $sort-link-arrow-size-small: 8px;
 $sort-link-arrow-spacing: 4px;
 $sort-link-arrow-margin: -4px;
 $govuk-global-styles: true;
-
-// gem components
-@import "govuk_publishing_components/all-components";
 
 // local components
 @import "components/accessible-autocomplete";
